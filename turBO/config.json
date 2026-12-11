@@ -1,0 +1,9 @@
+{
+  "widget": { "x": 50, "y": 50, "visible": true, "width": 360 },
+  "theme": "system",
+  "auto_start": true,
+  "reminders": { "enabled": true, "default_time": "09:00", "sound": true },
+  "tmdb_api_key": "",
+  "lastfm_api_key": "",
+  "backup": { "enabled": true, "interval_days": 7, "max_backups": 10 }
+}

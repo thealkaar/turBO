@@ -1,0 +1,9 @@
+PySide6>=6.6.0
+markdown-it-py>=3.0.0
+pygments>=2.17.0
+requests>=2.31.0
+Pillow>=10.0.0
+pytz>=2024.1
+windows-toasts>=1.1.0
+pywin32>=306
+sqlite-utils>=3.37.0
